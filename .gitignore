@@ -1,3 +1,5 @@
 /vendor/
 /.env
 /.idea/
+/var/cache/
+/var/templates_c/
